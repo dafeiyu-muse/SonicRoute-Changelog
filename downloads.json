@@ -1,192 +1,192 @@
 {
-  "snapshot_time": "2026-12-25 21:06",
+  "snapshot_time": "2026-12-26 09:40",
   "versions": {
     "v2.20": {
-      "downloads": 42,
+      "downloads": 60,
       "date": "2026-12-25"
     },
     "v2.11": {
-      "downloads": 154,
+      "downloads": 158,
       "date": "2026-12-23"
     },
     "v2.10": {
-      "downloads": 409,
+      "downloads": 413,
       "date": "2026-12-15"
     },
     "v2.02-beta": {
-      "downloads": 67,
+      "downloads": 71,
       "date": "2026-12-09"
     },
     "v2.02": {
-      "downloads": 448,
+      "downloads": 452,
       "date": "2026-12-06"
     },
     "v2.01-beta": {
-      "downloads": 61,
+      "downloads": 65,
       "date": "2026-12-04"
     },
     "v2.01": {
-      "downloads": 170,
+      "downloads": 174,
       "date": "2026-12-03"
     },
     "v2.00": {
-      "downloads": 309,
+      "downloads": 313,
       "date": "2026-11-28"
     },
     "v1.36": {
-      "downloads": 194,
+      "downloads": 199,
       "date": "2026-11-24"
     },
     "v1.35": {
-      "downloads": 208,
+      "downloads": 212,
       "date": "2026-11-21"
     },
     "v1.34": {
-      "downloads": 83,
+      "downloads": 87,
       "date": "2026-11-21"
     },
     "v1.33": {
-      "downloads": 103,
+      "downloads": 107,
       "date": "2026-11-18"
     },
     "v1.32": {
-      "downloads": 167,
+      "downloads": 171,
       "date": "2026-11-14"
     },
     "v1.31": {
-      "downloads": 91,
+      "downloads": 93,
       "date": "2026-11-08"
     },
     "v1.30": {
-      "downloads": 69,
+      "downloads": 73,
       "date": "2026-11-04"
     },
     "v1.29": {
-      "downloads": 109,
+      "downloads": 113,
       "date": "2026-10-27"
     },
     "v1.28": {
-      "downloads": 52,
+      "downloads": 56,
       "date": "2026-10-26"
     },
     "v1.27": {
-      "downloads": 53,
+      "downloads": 57,
       "date": "2026-10-24"
     },
     "v1.26": {
-      "downloads": 49,
+      "downloads": 53,
       "date": "2026-10-23"
     },
     "v1.25": {
-      "downloads": 31,
+      "downloads": 35,
       "date": "2026-10-22"
     },
     "v1.24": {
-      "downloads": 23,
+      "downloads": 25,
       "date": "2026-10-20"
     },
     "v1.23": {
-      "downloads": 47,
+      "downloads": 49,
       "date": "2026-10-15"
     },
     "v1.22": {
-      "downloads": 28,
+      "downloads": 30,
       "date": "2026-10-11"
     },
     "v1.21": {
-      "downloads": 16,
+      "downloads": 18,
       "date": "2026-10-09"
     },
     "v1.20": {
-      "downloads": 32,
+      "downloads": 34,
       "date": "2026-10-01"
     },
     "v1.19": {
-      "downloads": 98,
+      "downloads": 100,
       "date": "2026-09-21"
     },
     "v1.18": {
-      "downloads": 36,
+      "downloads": 37,
       "date": "2026-09-18"
     },
     "v1.17": {
-      "downloads": 18,
+      "downloads": 19,
       "date": "2026-09-17"
     },
     "v1.16": {
-      "downloads": 26,
+      "downloads": 27,
       "date": "2026-09-14"
     },
     "v1.15": {
-      "downloads": 25,
+      "downloads": 26,
       "date": "2026-09-13"
     },
     "v1.14": {
-      "downloads": 37,
+      "downloads": 38,
       "date": "2026-09-12"
     },
     "v1.13": {
-      "downloads": 21,
+      "downloads": 22,
       "date": "2026-09-11"
     },
     "v1.12": {
-      "downloads": 27,
+      "downloads": 28,
       "date": "2026-09-09"
     },
     "v1.11": {
-      "downloads": 23,
+      "downloads": 24,
       "date": "2026-09-05"
     },
     "v1.10": {
-      "downloads": 28,
+      "downloads": 29,
       "date": "2026-09-04"
     },
     "v1.0.9": {
-      "downloads": 17,
+      "downloads": 18,
       "date": "2026-08-31"
     },
     "v1.0.8": {
-      "downloads": 18,
+      "downloads": 19,
       "date": "2026-08-28"
     },
     "v1.0.7r2": {
-      "downloads": 22,
+      "downloads": 23,
       "date": "2026-08-28"
     },
     "v1.0.7": {
-      "downloads": 21,
+      "downloads": 22,
       "date": "2026-08-28"
     },
     "v1.0.6": {
-      "downloads": 19,
-      "date": "2026-08-26"
-    },
-    "v1.0.5r4": {
-      "downloads": 18,
-      "date": "2026-08-26"
-    },
-    "v1.0.5r3": {
-      "downloads": 18,
-      "date": "2026-08-26"
-    },
-    "v1.0.5r2": {
-      "downloads": 18,
-      "date": "2026-08-26"
-    },
-    "v1.0.4": {
-      "downloads": 18,
-      "date": "2026-08-26"
-    },
-    "v1.0.3": {
-      "downloads": 18,
-      "date": "2026-08-26"
-    },
-    "v1.0.2": {
       "downloads": 20,
       "date": "2026-08-26"
     },
+    "v1.0.5r4": {
+      "downloads": 19,
+      "date": "2026-08-26"
+    },
+    "v1.0.5r3": {
+      "downloads": 19,
+      "date": "2026-08-26"
+    },
+    "v1.0.5r2": {
+      "downloads": 19,
+      "date": "2026-08-26"
+    },
+    "v1.0.4": {
+      "downloads": 19,
+      "date": "2026-08-26"
+    },
+    "v1.0.3": {
+      "downloads": 19,
+      "date": "2026-08-26"
+    },
+    "v1.0.2": {
+      "downloads": 21,
+      "date": "2026-08-26"
+    },
     "v1.12r": {
-      "downloads": 6,
+      "downloads": 7,
       "date": "2026-09-27"
     }
   }
