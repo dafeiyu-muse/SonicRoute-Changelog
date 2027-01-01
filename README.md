@@ -1,6 +1,6 @@
 # SonicRoute-Changelog
 
-[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-48%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-4087%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.21--beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
+[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-48%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-4190%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.21--beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
 
 > 📜 收录 SonicRoute 每个版本的官方变化，内容来自上游 release 说明原文；源仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)，上游发布页：[Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases)。
 
@@ -8,17 +8,17 @@
 
 ## 📥 下载量
 
-**总下载量：4087 次**（48 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2027-01-01 12:37；数字会随时间增长。
+**总下载量：4190 次**（48 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2027-01-02 03:19；数字会随时间增长。
 
 ![下载量 Top 10](downloads-top10.svg)
 
-前三名合计 **1234 次**，占总下载量的 **30.2%**；前十名合计 **2580 次**，占总下载量的 **63.1%**。
+前三名合计 **1269 次**，占总下载量的 **30.3%**；前十名合计 **2625 次**，占总下载量的 **62.6%**。
 
-涨幅为与上一快照（2026-12-31 12:19）相比的变化。
+涨幅为与上一快照（2027-01-01 12:37）相比的变化。
 
 ## 🧭 快速导航
 
-- **2026 年 12 月**：[v2.20](#v220) · [v2.11](#v211) · [v2.10](#v210) · [v2.02-beta](#v202-beta) · [v2.02](#v202) · [v2.01-beta](#v201-beta) · [v2.01](#v201)
+- **2026 年 12 月**：[v2.21-beta](#v221-beta) · [v2.20](#v220) · [v2.11](#v211) · [v2.10](#v210) · [v2.02-beta](#v202-beta) · [v2.02](#v202) · [v2.01-beta](#v201-beta) · [v2.01](#v201)
 - **2026 年 11 月**：[v2.00](#v200) · [v1.36](#v136) · [v1.35](#v135) · [v1.34](#v134) · [v1.33](#v133) · [v1.32](#v132) · [v1.31](#v131) · [v1.30](#v130)
 - **2026 年 10 月**：[v1.29](#v129) · [v1.28](#v128) · [v1.27](#v127) · [v1.26](#v126) · [v1.25](#v125) · [v1.24](#v124) · [v1.23](#v123) · [v1.22](#v122) · [v1.21](#v121) · [v1.20](#v120)
 - **2026 年 9 月**：[v1.12r](#v112r) · [v1.19](#v119) · [v1.18](#v118) · [v1.17](#v117) · [v1.16](#v116) · [v1.15](#v115) · [v1.14](#v114) · [v1.13](#v113) · [v1.12](#v112) · [v1.11](#v111) · [v1.10](#v110)
@@ -28,6 +28,7 @@
 
 | 版本 | 发布日期 | 主题 |
 | --- | --- | --- |
+| [v2.21-beta](#v221-beta) | 2026-12-27 | Windows 11 亚克力背景、透明窗口交互修复、快速面板与音量 OSD 优化 |
 | [v2.20](#v220) | 2026-12-25 | 原生插件系统（Full / Lite）、自动化插件触发与动作（9 种触发 / 42 项动作）、实验性 Endpoint Loopback 低延迟捕获、OSD 与快速面板/画布同步统一及多项系统审计修复 |
 | [v2.11](#v211) | 2026-12-23 | 外部音源自动化（8 种触发 / 41 项动作）、主窗口位置记忆与 25 秒闲置图形释放、更新检查统一、Windows Link 盘符共享、整机传声到手机、Android 1.4 正式版联动与 ADB 配对修复 |
 | [v2.10](#v210) | 2026-12-15 | 音频分组与音量联动、多输出同步窗口、自动化执行记录、Windows Link 外网中继与 Android 1.3 互联适配 |
@@ -80,13 +81,106 @@
 
 ## 📜 完整版变化记录
 
-以下为 47 个版本的完整发布说明原文，按发布日期倒序排列；每章末尾可返回[版本总览](#-版本总览)。
+以下为 48 个版本的完整发布说明原文，按发布日期倒序排列；每章末尾可返回[版本总览](#-版本总览)。
+
+## v2.21-beta
+
+发布日期：2026-12-27 · 上游 release：[v2.21-beta](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.21-beta)
+
+下载量：**100 次**
+
+# 🎧 SonicRoute v2.21 Beta
+
+> **主题** Windows 11 亚克力背景、透明窗口交互修复、快速面板与音量 OSD 优化 · [📥 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.21-beta) · [🏷️ 正式版 v2.20](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.20) · [📖 使用指南](https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+
+---
+
+## ✨ 更新亮点
+
+相比正式版 `v2.20`，本次更新适用于 **Full 和 Lite**。
+
+- 🪟 **新增 Windows 11 亚克力背景**。主窗口、快速面板、音量 OSD 和弹出菜单支持实时模糊窗口后方的内容，还能搭配自己的背景图片。默认开启，可在「主题」页关闭。
+- 🎨 **背景效果有了状态提示**。如果看不到模糊效果，「主题」页会显示原因，例如系统透明效果已关闭、节能模式已开启，或背景不透明度已调到 100%。
+- 🖱️ **修复透明窗口点击穿透**。即使关闭亚克力并将背景不透明度调到 0%，点击主窗口空白区域也不会误触后方窗口，仍可拖动标题栏和编辑背景图片。
+- 🎛️ **快速面板调整更稳定**。向下拉伸时，面板底部会停在屏幕工作区内。调整高度意外中断时，面板会恢复原来的尺寸，旁边的音量和设备面板也会重新对齐。
+- ⚡ **减少主题预览与音量 OSD 的重复绘制**。拖动滑块时，数值没变就不重复刷新预览。音量提示淡入淡出时复用已绘制的画面，连续调节音量时也能正确恢复背景模糊。
+
+---
+
+## 🛠️ 详细更新
+
+### 1. Full 与 Lite · 亚克力背景与自定义图片
+
+- **开启方式**。在 Windows 11 中打开系统「透明效果」，进入 SonicRoute「主题」页，开启「亚克力背景」，把「背景不透明度」调到 100% 以下。可以从默认的 85% 开始调整。
+- **自动暂停与恢复**。使用远程桌面、启用高对比度或节能模式时，亚克力会暂停。恢复支持条件后会重新启用。Windows 10 继续使用普通背景。系统无法应用模糊时，界面也会给出提示。
+- **图片预览与裁切**。背景不透明度为 0% 时，跳过不可见的背景图片加载和预览。此时仍可打开裁切窗口，按需加载原图。调整不透明度经过 100% 时，状态提示不会再挤动滑块。
+
+### 2. Full 与 Lite · 快速面板、音量提示与主题滑块
+
+- **面板定位**。切换亚克力开关时，快速面板保持在同一位置。取消位置调整或拖动中断后，展开的音量面板和 Full 版设备面板会跟随主面板恢复位置。
+- **淡出与重新显示**。音量 OSD 和快速面板接近完全淡出时释放背景模糊，避免留下模糊色块。淡出途中再次调节音量或重新打开面板，背景效果随窗口恢复。
+- **按数值刷新**。背景不透明度、OSD 宽度、字体缩放、淡入时间、淡出时间和快速面板高度共 6 个滑块，仅在跨过实际数值档位时更新对应预览。
+
+### 3. 验证范围
+
+- Full 与 Lite 分别通过版型、可靠性检查和 81 项背景相关断言，覆盖亚克力开关、透明区域点击、滑块拖动及淡入淡出。部分系统状态通过模拟验证。
+- x64 和 ARM64 均已构建并校验文件版本、架构与 SHA-256。ARM64 为交叉编译，尚未在 ARM64 真机上运行。
+
+---
+
+<details>
+<summary>English release notes</summary>
+
+## What’s new
+
+Compared with Stable `v2.20`, both Full and Lite include the following changes.
+
+- **Windows 11 acrylic backgrounds.** The main window, Quick Panel, volume OSD and popup menus can blur the desktop behind them. You can keep your custom images. Acrylic is on by default and can be turned off under **Theme**.
+- **Clearer status messages.** Theme explains when blur is paused. Enable Windows transparency effects and set background opacity below 100% to see it. Energy saver, high contrast and Remote Desktop sessions temporarily suspend blur.
+- **Transparent window input.** With acrylic off and opacity at 0%, clicks in blank areas no longer reach the window behind SonicRoute. You can still drag the title bar and edit background crops.
+- **Quick Panel positioning.** Resizing respects the bottom of the work area. An interrupted resize restores the previous height and realigns companion panels.
+- **Fewer redraws.** Six theme sliders skip redundant preview updates. The volume OSD reuses the rendered frame during fades and restores blur when you adjust the volume again.
+
+### Scope and limitations
+
+Windows 10 keeps the standard background. Full and Lite each passed 81 backdrop assertions. Some system conditions were simulated. ARM64 packages were cross-compiled and their PE headers were checked, with no on-device ARM64 testing.
+
+</details>
+
+---
+
+## 📦 资产下载与校验
+
+本次为 **GitHub 预发布版**。使用 `v2.20` 便携版时，可在应用内手动点击「检查更新」查找 Beta。启动后的自动检查仍只查询正式版。
+
+| 版本 | 下载 | 说明 |
+| --- | --- | --- |
+| ⭐ **Full**（全功能版） | [x64](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.21-beta/SonicRoute-v2.21-beta-x64.exe) / [ARM64（实验）](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.21-beta/SonicRoute-v2.21-beta-arm64.exe) | 适合需要 Windows 互联、Android 互联、蓝牙音频接收或 AirPlay 的用户 |
+| 🪶 **Lite**（纯 PC 轻量版） | [x64](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.21-beta/SonicRoute-v2.21-beta-Lite-x64.exe) / [ARM64（实验）](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.21-beta/SonicRoute-v2.21-beta-Lite-arm64.exe) | 适合只使用本机音频功能的用户，同样支持亚克力背景 |
+| 📋 **更新清单** | [`SonicRoute-update.json`](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.21-beta/SonicRoute-update.json) | 便携版更新时按版型、运行时和架构选包 |
+| 🔒 **校验散列** | [`SHA256SUMS.txt`](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.21-beta/SHA256SUMS.txt) | 四个便携包与更新清单的 SHA-256 校验值 |
+
+桌面版需要 Windows 10 2004（内部版本 19041）或更高版本，亚克力背景需要 Windows 11。四个便携包均为未签名的 .NET 10 Native AOT 单文件 EXE。SHA-256 可用于核对文件完整性，不能替代发布者数字签名。
+
+手动升级同版型便携程序时，请先从托盘退出旧版，再替换对应的 EXE。设置、规则和插件数据保留在用户数据目录中。
+
+To upgrade the same portable edition, exit SonicRoute from the system tray and replace its executable. Settings, rules and plugin data stay in your user data directory. Use **Check for updates** manually to discover this Beta. Automatic checks follow stable releases.
+
+---
+
+## 📜 许可证说明（GPL-3.0-only）
+
+本版采用 GPL-3.0-only。第三方组件沿用各自的许可证。[许可证全文](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.21-beta/LICENSE) · [第三方声明](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.21-beta/packaging/AndroidLab/THIRD-PARTY-NOTICES.md) · [与正式版 v2.20 比较](https://github.com/kunkunkunQoQ/SonicRoute/compare/v2.20...v2.21-beta)
+
+> [⬆ 返回版本总览](#-版本总览)
+
+---
 
 ## v2.20
 
 发布日期：2026-12-25 · 上游 release：[v2.20](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.20)
 
-下载量：**369 次**
+下载量：**403 次**
 
 # 🎧 SonicRoute v2.20
 
@@ -195,7 +289,7 @@ To upgrade the same portable edition, exit it from the system tray and replace i
 
 发布日期：2026-12-23 · 上游 release：[v2.11](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.11)
 
-下载量：**161 次**
+下载量：**162 次**
 
 # 🎧 SonicRoute v2.11
 
@@ -532,7 +626,7 @@ To upgrade the same portable edition, exit it from the system tray and replace i
 
 发布日期：2026-12-06 · 上游 release：[v2.02](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.02)
 
-下载量：**452 次**
+下载量：**453 次**
 
 # 🎧 SonicRoute v2.02
 
@@ -873,7 +967,7 @@ For first-time Beta use, download the matching portable executable manually, exi
 
 发布日期：2026-11-28 · 上游 release：[v2.00](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00)
 
-下载量：**313 次**
+下载量：**314 次**
 
 # 🎧 SonicRoute v2.00
 
@@ -981,7 +1075,7 @@ To upgrade the same portable edition, exit it from the system tray and replace i
 
 发布日期：2026-11-24 · 上游 release：[v1.36](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.36)
 
-下载量：**200 次**
+下载量：**202 次**
 
 # 🎧 SonicRoute v1.36 正式版
 
@@ -1068,7 +1162,7 @@ To upgrade a portable edition, close that edition before replacing its executabl
 
 发布日期：2026-11-21 · 上游 release：[v1.35](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.35)
 
-下载量：**212 次**
+下载量：**214 次**
 
 # 🎧 SonicRoute v1.35 正式版
 
@@ -1147,7 +1241,7 @@ To upgrade a portable edition, close that edition before replacing its executabl
 
 发布日期：2026-11-21 · 上游 release：[v1.34](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.34)
 
-下载量：**87 次**
+下载量：**88 次**
 
 # 🎧 SonicRoute v1.34 正式版
 
@@ -1248,7 +1342,7 @@ To upgrade a portable edition, close that edition before replacing its executabl
 
 发布日期：2026-11-18 · 上游 release：[v1.33](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.33)
 
-下载量：**107 次**
+下载量：**109 次**
 
 # 🎧 SonicRoute v1.33 正式版
 
@@ -1306,7 +1400,7 @@ To upgrade a portable edition, close that edition before replacing its executabl
 
 发布日期：2026-11-14 · 上游 release：[v1.32](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.32)
 
-下载量：**172 次**
+下载量：**174 次**
 
 # 🎧 SonicRoute v1.32 正式版
 
@@ -1363,7 +1457,7 @@ To upgrade a portable edition, close that edition before replacing its executabl
 
 发布日期：2026-11-08 · 上游 release：[v1.31](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.31)
 
-下载量：**93 次**
+下载量：**94 次**
 
 # 🎧 SonicRoute v1.31 正式版
 
@@ -1418,7 +1512,7 @@ To upgrade a portable edition, close that edition before replacing its executabl
 
 发布日期：2026-11-04 · 上游 release：[v1.30](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.30)
 
-下载量：**73 次**
+下载量：**74 次**
 
 # 🎧 SonicRoute v1.30 正式版
 
@@ -1500,7 +1594,7 @@ Full 与 Lite 按单 EXE 提供，不做额外程序压缩；Legacy 是 13 文�
 
 发布日期：2026-10-27 · 上游 release：[v1.29](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.29)
 
-下载量：**113 次**
+下载量：**115 次**
 
 # 🎧 SonicRoute v1.29 正式版
 
@@ -1605,7 +1699,7 @@ Full 与 Lite 按单 EXE 提供，不做额外程序压缩；Legacy 是 13 文�
 
 发布日期：2026-10-26 · 上游 release：[v1.28](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.28)
 
-下载量：**56 次**
+下载量：**58 次**
 
 # 🎧 SonicRoute v1.28 正式版
 
@@ -1702,7 +1796,7 @@ Full 与 Lite 按单 EXE 提供，不做额外程序压缩；Legacy 是 13 文�
 
 发布日期：2026-10-24 · 上游 release：[v1.27](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.27)
 
-下载量：**57 次**
+下载量：**58 次**
 
 # 🎧 SonicRoute v1.27 正式版
 
@@ -1798,7 +1892,7 @@ Full 与 Lite 按单 EXE 提供，不做额外程序压缩；Legacy 是 13 文�
 
 发布日期：2026-10-23 · 上游 release：[v1.26](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.26)
 
-下载量：**53 次**
+下载量：**55 次**
 
 # 🎧 SonicRoute v1.26 正式版
 
@@ -1886,7 +1980,7 @@ Windows 底层将音频设备划分为数据流向（播放 Render / 录音 Capt
 
 发布日期：2026-10-22 · 上游 release：[v1.25](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.25)
 
-下载量：**35 次**
+下载量：**37 次**
 
 # 🎧 SonicRoute v1.25 正式版
 
@@ -1976,7 +2070,7 @@ Windows 底层将音频设备划分为数据流向（播放 Render / 录音 Capt
 
 发布日期：2026-10-20 · 上游 release：[v1.24](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.24)
 
-下载量：**25 次**
+下载量：**26 次**
 
 # 🎧 SonicRoute v1.24 正式版
 
@@ -2058,7 +2152,7 @@ Windows 底层将音频设备划分为数据流向（播放 Render / 录音 Capt
 
 发布日期：2026-10-15 · 上游 release：[v1.23](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.23)
 
-下载量：**49 次**
+下载量：**50 次**
 
 # 🎧 SonicRoute v1.23 正式版
 
@@ -2131,7 +2225,7 @@ Windows 底层将音频设备划分为数据流向（播放 Render / 录音 Capt
 
 发布日期：2026-10-11 · 上游 release：[v1.22](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.22)
 
-下载量：**30 次**
+下载量：**32 次**
 
 # 🎧 SonicRoute v1.22 正式版
 
@@ -2276,7 +2370,7 @@ Windows 底层将音频设备划分为数据流向（播放 Render / 录音 Capt
 
 发布日期：2026-10-01 · 上游 release：[v1.20](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.20)
 
-下载量：**34 次**
+下载量：**35 次**
 
 # 🎧 SonicRoute v1.20 正式版
 
@@ -2403,7 +2497,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-21 · 上游 release：[v1.19](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.19)
 
-下载量：**100 次**
+下载量：**102 次**
 
 # 🎧 SonicRoute v1.19 正式版
 
@@ -2458,7 +2552,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-18 · 上游 release：[v1.18](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.18)
 
-下载量：**37 次**
+下载量：**38 次**
 
 # 🎧 SonicRoute v1.18 正式版
 
@@ -2510,7 +2604,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-17 · 上游 release：[v1.17](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.17)
 
-下载量：**19 次**
+下载量：**20 次**
 
 # 🎧 SonicRoute v1.17 正式版
 
@@ -2562,7 +2656,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-14 · 上游 release：[v1.16](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.16)
 
-下载量：**27 次**
+下载量：**28 次**
 
 # 🎧 SonicRoute v1.16 正式版
 
@@ -2614,7 +2708,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-13 · 上游 release：[v1.15](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.15)
 
-下载量：**26 次**
+下载量：**27 次**
 
 # 🎧 SonicRoute v1.15 正式版
 
@@ -2716,7 +2810,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-11 · 上游 release：[v1.13](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.13)
 
-下载量：**22 次**
+下载量：**23 次**
 
 # 🎧 SonicRoute v1.13 正式版
 
@@ -2766,7 +2860,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-09 · 上游 release：[v1.12](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.12)
 
-下载量：**28 次**
+下载量：**29 次**
 
 # 🎧 SonicRoute v1.12 正式版
 
@@ -2815,7 +2909,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-05 · 上游 release：[v1.11](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.11)
 
-下载量：**24 次**
+下载量：**25 次**
 
 # 🎧 SonicRoute v1.11 正式版
 
@@ -2864,7 +2958,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-04 · 上游 release：[v1.10](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.10)
 
-下载量：**29 次**
+下载量：**30 次**
 
 # 🎧 SonicRoute v1.10 正式版
 
@@ -2913,7 +3007,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-31 · 上游 release：[v1.0.9](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.9)
 
-下载量：**18 次**
+下载量：**19 次**
 
 # 🎧 SonicRoute v1.0.9 正式版
 
@@ -3009,7 +3103,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-28 · 上游 release：[v1.0.7r2](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.7r2)
 
-下载量：**23 次**
+下载量：**24 次**
 
 # 🎧 SonicRoute v1.0.7r2 正式版
 
@@ -3057,7 +3151,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-28 · 上游 release：[v1.0.7](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.7)
 
-下载量：**22 次**
+下载量：**23 次**
 
 # 🎧 SonicRoute v1.0.7 正式版
 
@@ -3154,7 +3248,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-26 · 上游 release：[v1.0.5r4](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.5r4)
 
-下载量：**19 次**
+下载量：**21 次**
 
 # 🎧 SonicRoute v1.0.5r4 正式版
 
@@ -3201,7 +3295,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-26 · 上游 release：[v1.0.5r3](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.5r3)
 
-下载量：**19 次**
+下载量：**20 次**
 
 # 🎧 SonicRoute v1.0.5r3 正式版
 
@@ -3248,7 +3342,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-26 · 上游 release：[v1.0.4](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.4)
 
-下载量：**19 次**
+下载量：**20 次**
 
 # 🎧 SonicRoute v1.0.4 正式版
 
@@ -3296,7 +3390,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-26 · 上游 release：[v1.0.3](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.3)
 
-下载量：**19 次**
+下载量：**20 次**
 
 # 🎧 SonicRoute v1.0.3 正式版
 
@@ -3344,7 +3438,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-26 · 上游 release：[v1.0.2](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.2)
 
-下载量：**21 次**
+下载量：**22 次**
 
 # 🎧 SonicRoute v1.0.2 正式版
 
@@ -3393,7 +3487,7 @@ sr "游戏开黑"
 
 发布日期：2026-08-26 · 上游 release：[v1.0.5r2](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.0.5r2)
 
-下载量：**19 次**
+下载量：**20 次**
 
 # 🎧 SonicRoute v1.0.5r2 正式版
 
